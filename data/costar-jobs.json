@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-27T20:45:31.731Z",
+  "scrapedAt": "2026-11-28T19:37:52.745Z",
   "jobs": [
     {
       "id": "446721862305",
@@ -164,6 +164,30 @@
       "datePosted": "11/19/2026"
     },
     {
+      "id": "446722226622",
+      "title": "Account Executive, CoStar Data & Analytics - Dallas, TX",
+      "location": "Dallas, TX",
+      "datePosted": "11/19/2026"
+    },
+    {
+      "id": "446722247055",
+      "title": "Director of Business Development, Builder - Zonda - Central Florida (Orlando)",
+      "location": "Remote, FL",
+      "datePosted": "11/19/2026"
+    },
+    {
+      "id": "446722247059",
+      "title": "Director of Business Development, Builder - Zonda - North California (Sacramento/Central Valley)",
+      "location": "Remote, CA",
+      "datePosted": "11/19/2026"
+    },
+    {
+      "id": "446722247065",
+      "title": "Director of Business Development, Builder - Zonda - South Carolina, Alabama, Mississippi",
+      "location": "Remote, SC",
+      "datePosted": "11/19/2026"
+    },
+    {
       "id": "446722247070",
       "title": "Director of Business Development, Builder - Zonda - San Antonio, TX",
       "location": "Remote, TX",
@@ -215,30 +239,6 @@
       "id": "446722333183",
       "title": "Regional Director, Pacific Sales - Debt Solutions - Irvine or Century City, CA",
       "location": "Irvine, CA",
-      "datePosted": "11/19/2026"
-    },
-    {
-      "id": "446722226622",
-      "title": "Account Executive, CoStar Data & Analytics - Dallas, TX",
-      "location": "Dallas, TX",
-      "datePosted": "11/19/2026"
-    },
-    {
-      "id": "446722247055",
-      "title": "Director of Business Development, Builder - Zonda - Central Florida (Orlando)",
-      "location": "Remote, FL",
-      "datePosted": "11/19/2026"
-    },
-    {
-      "id": "446722247065",
-      "title": "Director of Business Development, Builder - Zonda - South Carolina, Alabama, Mississippi",
-      "location": "Remote, SC",
-      "datePosted": "11/19/2026"
-    },
-    {
-      "id": "446722247059",
-      "title": "Director of Business Development, Builder - Zonda - North California (Sacramento/Central Valley)",
-      "location": "Remote, CA",
       "datePosted": "11/19/2026"
     },
     {
@@ -410,14 +410,14 @@
       "datePosted": "11/12/2026"
     },
     {
-      "id": "446722192414",
-      "title": "Senior Software Engineer - Marketing Automation",
+      "id": "446722192407",
+      "title": "Senior Software Engineer - Sales Tools",
       "location": "Richmond, VA",
       "datePosted": "11/12/2026"
     },
     {
-      "id": "446722192407",
-      "title": "Senior Software Engineer - Sales Tools",
+      "id": "446722192414",
+      "title": "Senior Software Engineer - Marketing Automation",
       "location": "Richmond, VA",
       "datePosted": "11/12/2026"
     },
@@ -512,18 +512,6 @@
       "datePosted": "11/05/2026"
     },
     {
-      "id": "446721974623",
-      "title": "Workplace Specialist",
-      "location": "Arlington, VA",
-      "datePosted": "11/04/2026"
-    },
-    {
-      "id": "446721987360",
-      "title": "Sales Executive - LoopNet - Northwest Arkansas",
-      "location": "Remote, AR",
-      "datePosted": "11/04/2026"
-    },
-    {
       "id": "446722003066",
       "title": "Sales Associate, Land.com - Upstate New York",
       "location": "Remote, NY",
@@ -548,15 +536,9 @@
       "datePosted": "11/04/2026"
     },
     {
-      "id": "446722031454",
-      "title": "Account Executive, CoStar Data & Analytics - Pittsburgh , PA",
-      "location": "Pittsburgh, PA",
-      "datePosted": "11/04/2026"
-    },
-    {
-      "id": "446722058691",
-      "title": "Sales Associate, Apartments.com - Irvine, CA",
-      "location": "Irvine, CA",
+      "id": "446721974623",
+      "title": "Workplace Specialist",
+      "location": "Arlington, VA",
       "datePosted": "11/04/2026"
     },
     {
@@ -608,9 +590,9 @@
       "datePosted": "10/30/2026"
     },
     {
-      "id": "446721861547",
-      "title": "Software Engineer I (C#/.NET)",
-      "location": "Arlington, VA",
+      "id": "446721861432",
+      "title": "Account Executive, CoStar Data & Analytics - Phoenix, AZ",
+      "location": "Phoenix, AZ",
       "datePosted": "10/29/2026"
     },
     {
@@ -620,21 +602,21 @@
       "datePosted": "10/29/2026"
     },
     {
+      "id": "446721912917",
+      "title": "Part Time Field Researcher - Zonda - Prescott, AZ",
+      "location": "Remote, AZ",
+      "datePosted": "10/29/2026"
+    },
+    {
       "id": "446722119223",
       "title": "SEM Specialist, Analytics & Modeling, Homes.com",
       "location": "Irvine, CA",
       "datePosted": "10/29/2026"
     },
     {
-      "id": "446721861432",
-      "title": "Account Executive, CoStar Data & Analytics - Phoenix, AZ",
-      "location": "Phoenix, AZ",
-      "datePosted": "10/29/2026"
-    },
-    {
-      "id": "446721912917",
-      "title": "Part Time Field Researcher - Zonda - Prescott, AZ",
-      "location": "Remote, AZ",
+      "id": "446721861547",
+      "title": "Software Engineer I (C#/.NET)",
+      "location": "Arlington, VA",
       "datePosted": "10/29/2026"
     },
     {
@@ -644,14 +626,14 @@
       "datePosted": "10/28/2026"
     },
     {
-      "id": "446721830530",
-      "title": "Product Designer, Homes.com",
+      "id": "446721858667",
+      "title": "Account Executive, CoStar Data & Analytics - Arlington, VA",
       "location": "Arlington, VA",
       "datePosted": "10/28/2026"
     },
     {
-      "id": "446721858667",
-      "title": "Account Executive, CoStar Data & Analytics - Arlington, VA",
+      "id": "446721830530",
+      "title": "Product Designer, Homes.com",
       "location": "Arlington, VA",
       "datePosted": "10/28/2026"
     },
@@ -668,15 +650,15 @@
       "datePosted": "10/27/2026"
     },
     {
-      "id": "446721716490",
-      "title": "Debt Solutions - Senior Software Engineer",
-      "location": "San Diego, CA",
-      "datePosted": "10/23/2026"
-    },
-    {
       "id": "446721825148",
       "title": "Sales Associate - Apartments.com - Gainesville, FL",
       "location": "Remote, FL",
+      "datePosted": "10/23/2026"
+    },
+    {
+      "id": "446721716490",
+      "title": "Debt Solutions - Senior Software Engineer",
+      "location": "San Diego, CA",
       "datePosted": "10/23/2026"
     },
     {
@@ -710,26 +692,26 @@
       "datePosted": "10/19/2026"
     },
     {
-      "id": "446721615409",
-      "title": "Senior Background Check Specialist, CoStar Group - Richmond, VA",
-      "location": "Richmond, VA",
-      "datePosted": "10/16/2026"
-    },
-    {
       "id": "446721616414",
       "title": "Associate Photographer -  Milwaukee, WI",
       "location": "Remote, WI",
       "datePosted": "10/16/2026"
     },
     {
-      "id": "446721598362",
-      "title": "Manager, Accounts Receivable - CoStar Group, Richmond, VA",
+      "id": "446721615409",
+      "title": "Senior Background Check Specialist, CoStar Group - Richmond, VA",
       "location": "Richmond, VA",
-      "datePosted": "10/15/2026"
+      "datePosted": "10/16/2026"
     },
     {
       "id": "446721608999",
       "title": "Senior Sales Associate-Homes.com, Inside Sales",
+      "location": "Richmond, VA",
+      "datePosted": "10/15/2026"
+    },
+    {
+      "id": "446721598362",
+      "title": "Manager, Accounts Receivable - CoStar Group, Richmond, VA",
       "location": "Richmond, VA",
       "datePosted": "10/15/2026"
     },
@@ -752,15 +734,15 @@
       "datePosted": "10/13/2026"
     },
     {
-      "id": "446721553711",
-      "title": "Field Sales Account Executive - Matterport - Sunnyvale or San Francisco, CA",
-      "location": "Sunnyvale, CA",
-      "datePosted": "10/13/2026"
-    },
-    {
       "id": "446721580207",
       "title": "Account Executive, CoStar Data & Analytics - Salt Lake City, UT",
       "location": "Salt Lake City, UT",
+      "datePosted": "10/13/2026"
+    },
+    {
+      "id": "446721553711",
+      "title": "Field Sales Account Executive - Matterport - Sunnyvale or San Francisco, CA",
+      "location": "Sunnyvale, CA",
       "datePosted": "10/13/2026"
     },
     {
@@ -776,15 +758,15 @@
       "datePosted": "10/12/2026"
     },
     {
-      "id": "446721489749",
-      "title": "Associate Photographer - Fayetteville NC",
-      "location": "Remote, NC",
-      "datePosted": "10/09/2026"
-    },
-    {
       "id": "446721522035",
       "title": "Account Executive, CoStar Data & Analytics - Dallas, TX",
       "location": "Dallas, TX",
+      "datePosted": "10/09/2026"
+    },
+    {
+      "id": "446721489749",
+      "title": "Associate Photographer - Fayetteville NC",
+      "location": "Remote, NC",
       "datePosted": "10/09/2026"
     },
     {
@@ -800,20 +782,14 @@
       "datePosted": "10/08/2026"
     },
     {
-      "id": "446721485400",
-      "title": "Lease Analyst, Real Estate Manager & Visual Lease - Atlanta, GA",
-      "location": "Atlanta, GA",
+      "id": "446721545148",
+      "title": "Sales Recruiter - Homes.com Sales - Richmond VA",
+      "location": "Richmond, VA",
       "datePosted": "10/08/2026"
     },
     {
       "id": "446721545146",
       "title": "Sales Recruiter - Apartments.com Sales - Richmond VA",
-      "location": "Richmond, VA",
-      "datePosted": "10/08/2026"
-    },
-    {
-      "id": "446721545148",
-      "title": "Sales Recruiter - Homes.com Sales - Richmond VA",
       "location": "Richmond, VA",
       "datePosted": "10/08/2026"
     },
@@ -830,10 +806,10 @@
       "datePosted": "10/08/2026"
     },
     {
-      "id": "446721451554",
-      "title": "Sales Executive - LoopNet - New York City, NY",
-      "location": "New York, NY",
-      "datePosted": "10/07/2026"
+      "id": "446721485400",
+      "title": "Lease Analyst, Real Estate Manager & Visual Lease - Atlanta, GA",
+      "location": "Atlanta, GA",
+      "datePosted": "10/08/2026"
     },
     {
       "id": "446721453484",
@@ -845,6 +821,12 @@
       "id": "446721461380",
       "title": "Sales Associate, Land.com - Oklahoma",
       "location": "Remote, OK",
+      "datePosted": "10/07/2026"
+    },
+    {
+      "id": "446721451554",
+      "title": "Sales Executive - LoopNet - New York City, NY",
+      "location": "New York, NY",
       "datePosted": "10/07/2026"
     },
     {
@@ -860,14 +842,14 @@
       "datePosted": "10/07/2026"
     },
     {
-      "id": "446721431529",
-      "title": "Senior Zero Trust Network Access (ZTNA) Engineer- Arlington, VA",
+      "id": "446721433303",
+      "title": "Lead Functional ERP Analyst – Arlington, VA – CoStar Group",
       "location": "Arlington, VA",
       "datePosted": "10/06/2026"
     },
     {
-      "id": "446721433303",
-      "title": "Lead Functional ERP Analyst – Arlington, VA – CoStar Group",
+      "id": "446721431529",
+      "title": "Senior Zero Trust Network Access (ZTNA) Engineer- Arlington, VA",
       "location": "Arlington, VA",
       "datePosted": "10/06/2026"
     },
@@ -876,24 +858,6 @@
       "title": "Associate Implementation Consultant, CoStar Real Estate Manager - Iselin, NJ",
       "location": "Iselin, NJ",
       "datePosted": "10/06/2026"
-    },
-    {
-      "id": "446721414095",
-      "title": "Sales Associate, STR - Nashville, TN",
-      "location": "Nashville, TN",
-      "datePosted": "10/05/2026"
-    },
-    {
-      "id": "446721420696",
-      "title": "Senior Software Engineer - Land.com",
-      "location": "Austin, TX",
-      "datePosted": "10/05/2026"
-    },
-    {
-      "id": "446721448965",
-      "title": "Senior Edge Security Engineer",
-      "location": "Arlington, VA",
-      "datePosted": "10/05/2026"
     },
     {
       "id": "446721450049",
@@ -908,9 +872,27 @@
       "datePosted": "10/05/2026"
     },
     {
+      "id": "446721414095",
+      "title": "Sales Associate, STR - Nashville, TN",
+      "location": "Nashville, TN",
+      "datePosted": "10/05/2026"
+    },
+    {
       "id": "446721433298",
       "title": "Staff Accountant, Corporate Accounting - CoStar Group - Arlington, VA",
       "location": "Arlington, VA",
+      "datePosted": "10/05/2026"
+    },
+    {
+      "id": "446721448965",
+      "title": "Senior Edge Security Engineer",
+      "location": "Arlington, VA",
+      "datePosted": "10/05/2026"
+    },
+    {
+      "id": "446721420696",
+      "title": "Senior Software Engineer - Land.com",
+      "location": "Austin, TX",
       "datePosted": "10/05/2026"
     },
     {
@@ -972,6 +954,12 @@
       "title": "Director of Business Development, Building Products, Cincinnati OH",
       "location": "Cincinnati, OH",
       "datePosted": "09/30/2026"
+    },
+    {
+      "id": "446721328361",
+      "title": "Sales Associate, Apartments.com - Dallas, TX",
+      "location": "Dallas, TX",
+      "datePosted": "09/29/2026"
     },
     {
       "id": "446721328364",
@@ -1070,20 +1058,14 @@
       "datePosted": "09/29/2026"
     },
     {
-      "id": "446721328361",
-      "title": "Sales Associate, Apartments.com - Dallas, TX",
-      "location": "Dallas, TX",
-      "datePosted": "09/29/2026"
-    },
-    {
-      "id": "446721323624",
-      "title": "Senior Manager, Technical Accounting",
+      "id": "446721320560",
+      "title": "AI Tools Manager, Matterport - Arlington, VA",
       "location": "Arlington, VA",
       "datePosted": "09/28/2026"
     },
     {
-      "id": "446721320560",
-      "title": "AI Tools Manager, Matterport - Arlington, VA",
+      "id": "446721323624",
+      "title": "Senior Manager, Technical Accounting",
       "location": "Arlington, VA",
       "datePosted": "09/28/2026"
     },
@@ -1136,12 +1118,6 @@
       "datePosted": "09/22/2026"
     },
     {
-      "id": "446721214365",
-      "title": "Principal Software Engineer",
-      "location": "Irvine, CA",
-      "datePosted": "09/21/2026"
-    },
-    {
       "id": "446721203177",
       "title": "Senior Product Marketing Manager - Commercial Real Estate, Matterport - Arlington, VA",
       "location": "Arlington, VA",
@@ -1151,6 +1127,12 @@
       "id": "446721203837",
       "title": "Senior Data Engineer (SQL Server)- Arlington, VA",
       "location": "Arlington, VA",
+      "datePosted": "09/21/2026"
+    },
+    {
+      "id": "446721214365",
+      "title": "Principal Software Engineer",
+      "location": "Irvine, CA",
       "datePosted": "09/21/2026"
     },
     {
@@ -1196,15 +1178,15 @@
       "datePosted": "09/15/2026"
     },
     {
-      "id": "446721142291",
-      "title": "Manager, Software Engineering",
-      "location": "Richmond, VA",
-      "datePosted": "09/15/2026"
-    },
-    {
       "id": "446721125914",
       "title": "Account Executive, CoStar Data & Analytics – Iselin, New Jersey",
       "location": "Iselin, NJ",
+      "datePosted": "09/15/2026"
+    },
+    {
+      "id": "446721142291",
+      "title": "Manager, Software Engineering",
+      "location": "Richmond, VA",
       "datePosted": "09/15/2026"
     },
     {
@@ -1226,15 +1208,15 @@
       "datePosted": "09/14/2026"
     },
     {
-      "id": "446721084791",
-      "title": "Regional Vice President, Southeast Sales - CoStar Data & Analytics – Atlanta, GA",
-      "location": "Atlanta, GA",
-      "datePosted": "09/11/2026"
-    },
-    {
       "id": "446721070020",
       "title": "Photographer - Little Rock, AR",
       "location": "Remote, AR",
+      "datePosted": "09/11/2026"
+    },
+    {
+      "id": "446721084791",
+      "title": "Regional Vice President, Southeast Sales - CoStar Data & Analytics – Atlanta, GA",
+      "location": "Atlanta, GA",
       "datePosted": "09/11/2026"
     },
     {
@@ -1418,12 +1400,6 @@
       "datePosted": "08/10/2026"
     },
     {
-      "id": "446720320113",
-      "title": "Sales Associate, Land.com- Montana",
-      "location": "Remote, MT",
-      "datePosted": "08/07/2026"
-    },
-    {
       "id": "446720320397",
       "title": "Account Executive - CoStar Data & Analytics - Southwest Florida, Ft. Myers, FL",
       "location": "Remote, FL",
@@ -1442,21 +1418,27 @@
       "datePosted": "08/07/2026"
     },
     {
+      "id": "446720320113",
+      "title": "Sales Associate, Land.com- Montana",
+      "location": "Remote, MT",
+      "datePosted": "08/07/2026"
+    },
+    {
       "id": "446720306097",
       "title": "Account Executive, CoStar Data & Analytics – Brooklyn OR Long Island, NY",
       "location": "New York, NY",
       "datePosted": "08/06/2026"
     },
     {
-      "id": "446720298277",
-      "title": "Sales Associate, Apartments. com - Fresno, CA",
-      "location": "Remote, CA",
-      "datePosted": "08/05/2026"
-    },
-    {
       "id": "446720461072",
       "title": "Senior DevOps Engineer",
       "location": "Irvine, CA",
+      "datePosted": "08/05/2026"
+    },
+    {
+      "id": "446720298277",
+      "title": "Sales Associate, Apartments. com - Fresno, CA",
+      "location": "Remote, CA",
       "datePosted": "08/05/2026"
     },
     {
@@ -1520,12 +1502,6 @@
       "datePosted": "07/10/2026"
     },
     {
-      "id": "446719664088",
-      "title": "Account Executive, CoStar Data & Analytics – Ontario, California (Inland Empire)",
-      "location": "Ontario, CA",
-      "datePosted": "07/09/2026"
-    },
-    {
       "id": "446719664093",
       "title": "Account Executive, CoStar Data & Analytics - Sacramento, CA",
       "location": "Sacramento, CA",
@@ -1544,6 +1520,12 @@
       "datePosted": "07/09/2026"
     },
     {
+      "id": "446719664088",
+      "title": "Account Executive, CoStar Data & Analytics – Ontario, California (Inland Empire)",
+      "location": "Ontario, CA",
+      "datePosted": "07/09/2026"
+    },
+    {
       "id": "446719586452",
       "title": "Sales Engineer, Matterport - Arlington, VA",
       "location": "Arlington, VA",
@@ -1556,27 +1538,27 @@
       "datePosted": "07/06/2026"
     },
     {
-      "id": "446719443951",
-      "title": "Associate Photographer - Knoxville, TN",
-      "location": "Remote, TN",
-      "datePosted": "06/30/2026"
-    },
-    {
       "id": "446719669435",
       "title": "Senior Software Engineer",
       "location": "San Diego, CA",
       "datePosted": "06/30/2026"
     },
     {
-      "id": "446719380950",
-      "title": "Associate Photographer - Gastonia/Lincolnton",
-      "location": "Remote, NC",
-      "datePosted": "06/26/2026"
+      "id": "446719443951",
+      "title": "Associate Photographer - Knoxville, TN",
+      "location": "Remote, TN",
+      "datePosted": "06/30/2026"
     },
     {
       "id": "446719380933",
       "title": "Associate Photographer- Brick, NJ",
       "location": "Remote, NJ",
+      "datePosted": "06/26/2026"
+    },
+    {
+      "id": "446719380950",
+      "title": "Associate Photographer - Gastonia/Lincolnton",
+      "location": "Remote, NC",
       "datePosted": "06/26/2026"
     },
     {
@@ -1700,15 +1682,15 @@
       "datePosted": "05/21/2026"
     },
     {
-      "id": "446718661489",
-      "title": "Regional Director, Major Account Sales - Matterport - Chicago, IL or Dallas, TX or Nashville, TN",
-      "location": "Chicago, IL",
-      "datePosted": "05/21/2026"
-    },
-    {
       "id": "446718631951",
       "title": "Majors Accounts Sales Executive - Matterport - Boston, MA",
       "location": "Boston, MA",
+      "datePosted": "05/21/2026"
+    },
+    {
+      "id": "446718661489",
+      "title": "Regional Director, Major Account Sales - Matterport - Chicago, IL or Dallas, TX or Nashville, TN",
+      "location": "Chicago, IL",
       "datePosted": "05/21/2026"
     },
     {
@@ -1742,12 +1724,6 @@
       "datePosted": "05/14/2026"
     },
     {
-      "id": "446718602839",
-      "title": "Search Engine Optimization (SEO) Manager, Homes.com",
-      "location": "Irvine, CA",
-      "datePosted": "05/12/2026"
-    },
-    {
       "id": "446718504160",
       "title": "Senior Director, HR Business Partner – Costar Group – Richmond, VA",
       "location": "Richmond, VA",
@@ -1757,6 +1733,12 @@
       "id": "446718509204",
       "title": "Lead DevOps Engineer",
       "location": "Richmond, VA",
+      "datePosted": "05/12/2026"
+    },
+    {
+      "id": "446718602839",
+      "title": "Search Engine Optimization (SEO) Manager, Homes.com",
+      "location": "Irvine, CA",
       "datePosted": "05/12/2026"
     },
     {
@@ -1886,15 +1868,15 @@
       "datePosted": "03/06/2026"
     },
     {
-      "id": "446717244833",
-      "title": "Major Accounts Sales Executive - Matterport -  New York, NY",
-      "location": "New York, NY",
-      "datePosted": "02/26/2026"
-    },
-    {
       "id": "446717101106",
       "title": "Major Accounts Sales Executive - Matterport -  Minneapolis, MN",
       "location": "Minneapolis, MN",
+      "datePosted": "02/26/2026"
+    },
+    {
+      "id": "446717244833",
+      "title": "Major Accounts Sales Executive - Matterport -  New York, NY",
+      "location": "New York, NY",
       "datePosted": "02/26/2026"
     },
     {
@@ -2018,12 +2000,6 @@
       "datePosted": "11/05/2026"
     },
     {
-      "id": "446721880185",
-      "title": "Senior Sales Executive, Residential (contract)",
-      "location": "Cremorne, Victoria, Australia",
-      "datePosted": "10/30/2026"
-    },
-    {
       "id": "446721883502",
       "title": "Bilingual Sales Associate, Apartments.com/ Associé(e) aux ventes bilingue, Apartments.com - Montréal, Québec",
       "location": "Montreal, Quebec, Canada",
@@ -2033,6 +2009,12 @@
       "id": "446721874588",
       "title": "Photography Manager - Sydney",
       "location": "Sydney, New South Wales, Australia",
+      "datePosted": "10/30/2026"
+    },
+    {
+      "id": "446721880185",
+      "title": "Senior Sales Executive, Residential (contract)",
+      "location": "Cremorne, Victoria, Australia",
       "datePosted": "10/30/2026"
     },
     {
@@ -2048,15 +2030,15 @@
       "datePosted": "10/29/2026"
     },
     {
-      "id": "446721823445",
-      "title": "Account Executive, Matterport - Madrid",
-      "location": "Madrid, Spain",
-      "datePosted": "10/28/2026"
-    },
-    {
       "id": "446721849975",
       "title": "Inside Sales Account Executive (German speaking), Matterport - London",
       "location": "London, United Kingdom",
+      "datePosted": "10/28/2026"
+    },
+    {
+      "id": "446721823445",
+      "title": "Account Executive, Matterport - Madrid",
+      "location": "Madrid, Spain",
       "datePosted": "10/28/2026"
     },
     {

@@ -1,6 +1,144 @@
 {
-  "scrapedAt": "2026-12-22T18:49:17.048Z",
+  "scrapedAt": "2026-12-23T18:43:33.270Z",
   "jobs": [
+    {
+      "id": "104972899872",
+      "title": "Senior Manager, Data Scientist",
+      "location": "McLean, VA",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "104972899824",
+      "title": "AML Sr. Investigator I - Sanctions Escalations",
+      "location": "McLean, VA",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "102515127168",
+      "title": "Analyst, Specialty Underwriter and Portfolio Manager",
+      "location": "McLean, VA",
+      "datePosted": "10/27/2026"
+    },
+    {
+      "id": "104972899744",
+      "title": "Cloud Engineer 4 (Managing Individual Contributor) - Core Technologies - AWS, Python, Gen AI Tooling",
+      "location": "Richmond, VA",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "104972899696",
+      "title": "Mobile Engineer 4 (iOS Engineer)",
+      "location": "New York, NY",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "104972899664",
+      "title": "AML Investigations Manager: List Screening Investigations (LSI)",
+      "location": "McLean, VA",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "103512685104",
+      "title": "Full-stack Engineer 4 (Python/Java/AWS)",
+      "location": "McLean, VA",
+      "datePosted": "11/19/2026"
+    },
+    {
+      "id": "104972899584",
+      "title": "Compliance Advisor Sr. Manager, Auto Finance",
+      "location": "Plano, TX",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "101715988656",
+      "title": "Full-Stack Engineer 4 (Python, React, AWS)",
+      "location": "Cambridge, MA",
+      "datePosted": "10/08/2026"
+    },
+    {
+      "id": "104972899504",
+      "title": "Manager, Project Manager- Brex Integration Management Office (IMO) - Strategic Engagement",
+      "location": "McLean, VA",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "101007327952",
+      "title": "Full-stack Engineer 5 (Nodejs/Go/Angularjs)",
+      "location": "McLean, VA",
+      "datePosted": "09/22/2026"
+    },
+    {
+      "id": "104972899424",
+      "title": "Underwriting Investment Research Analyst - FIG Investment Research Group",
+      "location": "Chicago, IL",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "102526159728",
+      "title": "Full-stack Engineer 4",
+      "location": "Plano, TX",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "101715988080",
+      "title": "Full-stack Engineer 4 (Python/AWS)",
+      "location": "Richmond, VA",
+      "datePosted": "11/19/2026"
+    },
+    {
+      "id": "101308940400",
+      "title": "Full-Stack Engineer 4 (Nodejs, Angularjs, Java)",
+      "location": "McLean, VA",
+      "datePosted": "09/29/2026"
+    },
+    {
+      "id": "104972899024",
+      "title": "Senior Manager, Full-stack Engineer - Card Tech",
+      "location": "Chicago, IL",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "102515126416",
+      "title": "Full-stack Engineer 4 (Python, PySpark, AWS)",
+      "location": "New York, NY",
+      "datePosted": "12/02/2026"
+    },
+    {
+      "id": "104964731568",
+      "title": "Sr. Manager, Sr. Counsel - US Commercial & Product (ATMs)",
+      "location": "McLean, VA",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "98222385248",
+      "title": "Accounting, Audit and Tax Manager",
+      "location": "Bengaluru, Karnataka",
+      "datePosted": "12/23/2026"
+    },
+    {
+      "id": "104946625136",
+      "title": "Inside Sales Manager",
+      "location": "Chicago, IL",
+      "datePosted": "12/22/2026"
+    },
+    {
+      "id": "104946625120",
+      "title": "Assistant Relationship Manager",
+      "location": "Chicago, IL",
+      "datePosted": "12/22/2026"
+    },
+    {
+      "id": "104946625088",
+      "title": "Relationship Manager",
+      "location": "Chicago, IL",
+      "datePosted": "12/22/2026"
+    },
+    {
+      "id": "101089240256",
+      "title": "Full-stack Engineer 4",
+      "location": "Plano, TX",
+      "datePosted": "09/24/2026"
+    },
     {
       "id": "104391394272",
       "title": "Senior Manager, Product Management- Workplace Experience",
@@ -2258,12 +2396,6 @@
       "datePosted": "10/09/2026"
     },
     {
-      "id": "95268758608",
-      "title": "Lead Software Engineer - Full Stack Engineer",
-      "location": "Mexico City, Mexico City",
-      "datePosted": "12/11/2026"
-    },
-    {
       "id": "104479937808",
       "title": "Sr Risk Associate - Global Payment Network",
       "location": "Richmond, VA",
@@ -2663,12 +2795,6 @@
       "id": "104391394432",
       "title": "Part Time Branch Ambassador - Northern & Bell",
       "location": "Bayside, NY",
-      "datePosted": "12/09/2026"
-    },
-    {
-      "id": "104391394288",
-      "title": "Machine Learning Engineer 5",
-      "location": "San Jose, CA",
       "datePosted": "12/09/2026"
     },
     {
@@ -3878,12 +4004,6 @@
       "datePosted": "12/02/2026"
     },
     {
-      "id": "102515126416",
-      "title": "Full-stack Engineer 4 (Python, PySpark, AWS)",
-      "location": "New York, NY",
-      "datePosted": "12/02/2026"
-    },
-    {
       "id": "104101099312",
       "title": "Senior Administrative Assistant (Administrative Support Assistant III)- Personal Loans",
       "location": "Riverwoods, IL",
@@ -3978,12 +4098,6 @@
       "title": "Principal Associate - Project Manager, Card Product Controllers (Hybrid)",
       "location": "McLean, VA",
       "datePosted": "12/02/2026"
-    },
-    {
-      "id": "101090793488",
-      "title": "Full-Stack Engineer 4 (Python, GO, API, AWS) (Cloud Operations Resilience Engineering)",
-      "location": "McLean, VA",
-      "datePosted": "09/24/2026"
     },
     {
       "id": "104101098544",
@@ -4272,12 +4386,6 @@
       "title": "Senior Associate - Internship Program Manager - Students and Grads",
       "location": "McLean, VA",
       "datePosted": "11/24/2026"
-    },
-    {
-      "id": "102340322592",
-      "title": "Principal Associate, Data Science - US Card (Upmarket Segments)",
-      "location": "McLean, VA",
-      "datePosted": "10/23/2026"
     },
     {
       "id": "104037568480",
@@ -4958,12 +5066,6 @@
       "datePosted": "09/25/2026"
     },
     {
-      "id": "103701079104",
-      "title": "Principal Risk Specialist - CRA Strategy & Program Management",
-      "location": "McLean, VA",
-      "datePosted": "11/23/2026"
-    },
-    {
       "id": "103701079072",
       "title": "Compliance Director, Regulation W & Finance",
       "location": "McLean, VA",
@@ -5414,18 +5516,6 @@
       "datePosted": "09/25/2026"
     },
     {
-      "id": "101715988080",
-      "title": "Full-stack Engineer 4 (Python/AWS)",
-      "location": "Richmond, VA",
-      "datePosted": "11/19/2026"
-    },
-    {
-      "id": "103512685104",
-      "title": "Full-stack Engineer 4 (Python/Java/AWS)",
-      "location": "McLean, VA",
-      "datePosted": "11/19/2026"
-    },
-    {
       "id": "103495142960",
       "title": "Senior Manager, Product Management - Enterprise Model Platforms",
       "location": "McLean, VA",
@@ -5570,12 +5660,6 @@
       "datePosted": "10/09/2026"
     },
     {
-      "id": "103448860576",
-      "title": "Senior Manager, Data Analysis - Credit Operations",
-      "location": "McLean, VA",
-      "datePosted": "11/17/2026"
-    },
-    {
       "id": "103448860416",
       "title": "Manager, Data Analysis - Credit Operations",
       "location": "McLean, VA",
@@ -5597,12 +5681,6 @@
       "id": "103442070096",
       "title": "Machine Learning Engineer 5 (Senior Manager, IC)",
       "location": "McLean, VA",
-      "datePosted": "11/17/2026"
-    },
-    {
-      "id": "103442070064",
-      "title": "Machine Learning Engineer 5 (Senior Manager, IC)",
-      "location": "New York, NY",
       "datePosted": "11/17/2026"
     },
     {
@@ -5670,12 +5748,6 @@
       "title": "Director, Business Card & Payments Finance (FP&A)",
       "location": "McLean, VA",
       "datePosted": "11/17/2026"
-    },
-    {
-      "id": "102515127168",
-      "title": "Analyst, Specialty Underwriter and Portfolio Manager",
-      "location": "McLean, VA",
-      "datePosted": "10/27/2026"
     },
     {
       "id": "103431123984",
@@ -7310,12 +7382,6 @@
       "datePosted": "10/30/2026"
     },
     {
-      "id": "102655365872",
-      "title": "Part Time Branch Ambassador - Vista Gardens",
-      "location": "Bowie, MD",
-      "datePosted": "10/30/2026"
-    },
-    {
       "id": "102655365200",
       "title": "Manager, Data Science - Model Risk Office",
       "location": "McLean, VA",
@@ -7670,12 +7736,6 @@
       "datePosted": "10/27/2026"
     },
     {
-      "id": "102526159728",
-      "title": "Full-stack Engineer 4",
-      "location": "Plano, TX",
-      "datePosted": "10/27/2026"
-    },
-    {
       "id": "102526159696",
       "title": "Director AI Engineer",
       "location": "San Jose, CA",
@@ -7871,12 +7931,6 @@
       "id": "102471616672",
       "title": "Senior Business Analyst- Third Party Issuing-Global Payment Network",
       "location": "McLean, VA",
-      "datePosted": "10/26/2026"
-    },
-    {
-      "id": "102471615664",
-      "title": "Sr Manager, Security Services- Global Workplace Services, Workplace and Retail Security",
-      "location": "New York, NY",
       "datePosted": "10/26/2026"
     },
     {
@@ -8092,12 +8146,6 @@
     {
       "id": "101090793760",
       "title": "Full-Stack Engineer 4 (Python, Java, AWS, CI/CD, GenAI) (Enterprise Platforms Technology)",
-      "location": "McLean, VA",
-      "datePosted": "09/24/2026"
-    },
-    {
-      "id": "101089240960",
-      "title": "Full-stack Engineer 4 (Java, Python, AWS) (Enterprise Platforms Technology)",
       "location": "McLean, VA",
       "datePosted": "09/24/2026"
     },
@@ -8320,12 +8368,6 @@
     {
       "id": "102008894928",
       "title": "Sr. Business Analyst, Commercial Real Estate",
-      "location": "McLean, VA",
-      "datePosted": "10/15/2026"
-    },
-    {
-      "id": "101998138208",
-      "title": "Front-End Engineer 4 (JavaScript, TypeScript, Angular)",
       "location": "McLean, VA",
       "datePosted": "10/15/2026"
     },
@@ -8672,12 +8714,6 @@
       "datePosted": "10/08/2026"
     },
     {
-      "id": "101715988656",
-      "title": "Full-Stack Engineer 4 (Python, React, AWS)",
-      "location": "Cambridge, MA",
-      "datePosted": "10/08/2026"
-    },
-    {
       "id": "101102398464",
       "title": "Full Stack Engineer 5",
       "location": "McLean, VA",
@@ -8912,12 +8948,6 @@
       "datePosted": "09/22/2026"
     },
     {
-      "id": "101629588848",
-      "title": "Senior Manager, Data Science - Capital One Personal Loan",
-      "location": "McLean, VA",
-      "datePosted": "10/06/2026"
-    },
-    {
       "id": "101620405264",
       "title": "Sr. Associate, Product Management - Recoveries DFS Integration",
       "location": "McLean, VA",
@@ -9052,12 +9082,6 @@
     {
       "id": "101450627808",
       "title": "Sr. Manager, Cyber Security - Information Security Office Consultant",
-      "location": "Plano, TX",
-      "datePosted": "10/02/2026"
-    },
-    {
-      "id": "101460824272",
-      "title": "Staff Full-stack Engineer - FS Tech Architecture",
       "location": "Plano, TX",
       "datePosted": "10/02/2026"
     },
@@ -9356,12 +9380,6 @@
       "datePosted": "09/28/2026"
     },
     {
-      "id": "101308940400",
-      "title": "Full-Stack Engineer 4 (Nodejs, Angularjs, Java)",
-      "location": "McLean, VA",
-      "datePosted": "09/29/2026"
-    },
-    {
       "id": "101308940176",
       "title": "Full-stack Engineer 5 (Cyber)",
       "location": "McLean, VA",
@@ -9566,12 +9584,6 @@
       "datePosted": "09/24/2026"
     },
     {
-      "id": "101089240256",
-      "title": "Full-stack Engineer 4",
-      "location": "Plano, TX",
-      "datePosted": "09/24/2026"
-    },
-    {
       "id": "101089240176",
       "title": "Staff Full-Stack Engineer",
       "location": "San Francisco, CA",
@@ -9710,12 +9722,6 @@
       "datePosted": "09/22/2026"
     },
     {
-      "id": "101007327952",
-      "title": "Full-stack Engineer 5 (Nodejs/Go/Angularjs)",
-      "location": "McLean, VA",
-      "datePosted": "09/22/2026"
-    },
-    {
       "id": "100994301776",
       "title": "Staff Full-stack Engineer",
       "location": "Riverwoods, IL",
@@ -9786,12 +9792,6 @@
       "title": "Full-stack Engineer 4 - Shopping (Remote-Eligible)",
       "location": "McLean, VA",
       "datePosted": "09/22/2026"
-    },
-    {
-      "id": "100963429632",
-      "title": "Machine Learning Engineer 4 (Python, AWS, SQL, GenAI) (Enterprise Platforms Technology)",
-      "location": "New York, NY",
-      "datePosted": "09/21/2026"
     },
     {
       "id": "100959430496",
@@ -10180,12 +10180,6 @@
     {
       "id": "101102398992",
       "title": "Manager, Product Manager - Claims",
-      "location": "McLean, VA",
-      "datePosted": "09/24/2026"
-    },
-    {
-      "id": "99983711712",
-      "title": "Manager, Data Analysis - US Card",
       "location": "McLean, VA",
       "datePosted": "09/24/2026"
     },

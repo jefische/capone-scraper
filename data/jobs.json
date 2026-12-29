@@ -1,6 +1,48 @@
 {
-  "scrapedAt": "2026-12-28T22:01:06.243Z",
+  "scrapedAt": "2026-12-29T19:40:06.594Z",
   "jobs": [
+    {
+      "id": "105212262144",
+      "title": "Full-stack Engineer 4",
+      "location": "New York, NY",
+      "datePosted": "12/29/2026"
+    },
+    {
+      "id": "103533429760",
+      "title": "Part Time Branch Ambassador - Virginia Gateway",
+      "location": "Gainesville, VA",
+      "datePosted": "12/29/2026"
+    },
+    {
+      "id": "105212262080",
+      "title": "Site Reliability Engineer - CORE Technologies (VPNs, Proxies and Secure Web Gateways, NTP, DDoS)",
+      "location": "Plano, TX",
+      "datePosted": "12/29/2026"
+    },
+    {
+      "id": "105212262048",
+      "title": "Senior Manager, Senior Counsel - Retail Bank Product & Platforms",
+      "location": "McLean, VA",
+      "datePosted": "12/29/2026"
+    },
+    {
+      "id": "101089240784",
+      "title": "Full-stack Engineer 4",
+      "location": "Plano, TX",
+      "datePosted": "12/29/2026"
+    },
+    {
+      "id": "103214378080",
+      "title": "Director, Privacy Compliance",
+      "location": "McLean, VA",
+      "datePosted": "11/12/2026"
+    },
+    {
+      "id": "102958152448",
+      "title": "Director, Full-Stack Engineer",
+      "location": "New York, NY",
+      "datePosted": "11/06/2026"
+    },
     {
       "id": "102902768192",
       "title": "Full Stack Engineer 4 (Bank Tech)",
@@ -54,18 +96,6 @@
       "title": "Full-stack Engineer 4 (Scala, React, AWS)",
       "location": "New York, NY",
       "datePosted": "09/22/2026"
-    },
-    {
-      "id": "103214378112",
-      "title": "Associate, Data Scientist - US Card",
-      "location": "McLean, VA",
-      "datePosted": "12/28/2026"
-    },
-    {
-      "id": "105154945408",
-      "title": "Senior Manager, Total Rewards",
-      "location": "Bengaluru, Karnataka",
-      "datePosted": "12/28/2026"
     },
     {
       "id": "104434790800",
@@ -502,12 +532,6 @@
     {
       "id": "104892066080",
       "title": "TripleTree - Investment Banking Associate",
-      "location": "New York, NY",
-      "datePosted": "12/21/2026"
-    },
-    {
-      "id": "104892065984",
-      "title": "Business Manager - Digital Product Strategy",
       "location": "New York, NY",
       "datePosted": "12/21/2026"
     },
@@ -1578,12 +1602,6 @@
       "title": "Deal Desk Manager, Revenue Operations - Capital One Software (Remote)",
       "location": "Richmond, VA",
       "datePosted": "12/16/2026"
-    },
-    {
-      "id": "101089240784",
-      "title": "Full-stack Engineer 4",
-      "location": "Plano, TX",
-      "datePosted": "09/24/2026"
     },
     {
       "id": "104687108016",
@@ -3092,12 +3110,6 @@
       "datePosted": "12/08/2026"
     },
     {
-      "id": "103214378080",
-      "title": "Director, Privacy Compliance",
-      "location": "McLean, VA",
-      "datePosted": "11/12/2026"
-    },
-    {
       "id": "102168968368",
       "title": "Senior Manager, Data Science - Business Card and Payment (People Leader)",
       "location": "McLean, VA",
@@ -3112,12 +3124,6 @@
     {
       "id": "104359540256",
       "title": "Full-Stack Engineer 4 (Risk Tech)",
-      "location": "McLean, VA",
-      "datePosted": "12/08/2026"
-    },
-    {
-      "id": "102568863744",
-      "title": "Manager, Market Engagement Lead - Community Impact & Investment (Greater Washington DC)",
       "location": "McLean, VA",
       "datePosted": "12/08/2026"
     },
@@ -4034,12 +4040,6 @@
       "datePosted": "12/02/2026"
     },
     {
-      "id": "104101098976",
-      "title": "Director, Risk Advisory - Global Payment Networks",
-      "location": "McLean, VA",
-      "datePosted": "12/02/2026"
-    },
-    {
       "id": "100673267200",
       "title": "Manager, Product Manager, Audit Insights & Innovation, AI and Data Engineering",
       "location": "McLean, VA",
@@ -4534,12 +4534,6 @@
     {
       "id": "104023157248",
       "title": "Senior Associate, Data Scientist - Applied AI",
-      "location": "McLean, VA",
-      "datePosted": "12/01/2026"
-    },
-    {
-      "id": "104023157056",
-      "title": "Associate Project Manager, Regulatory Affairs",
       "location": "McLean, VA",
       "datePosted": "12/01/2026"
     },
@@ -6428,12 +6422,6 @@
       "datePosted": "10/28/2026"
     },
     {
-      "id": "103090513744",
-      "title": "Director, Assistant General Counsel - Executive Compensation",
-      "location": "McLean, VA",
-      "datePosted": "11/09/2026"
-    },
-    {
       "id": "101007328192",
       "title": "Full-stack Engineer 4 - RiskTech",
       "location": "McLean, VA",
@@ -6587,12 +6575,6 @@
       "id": "102958153104",
       "title": "Sr. Associate, Financial Analyst",
       "location": "Richmond, VA",
-      "datePosted": "11/06/2026"
-    },
-    {
-      "id": "102958152448",
-      "title": "Director, Full-Stack Engineer - AML (Anti Money Laundering)",
-      "location": "New York, NY",
       "datePosted": "11/06/2026"
     },
     {
@@ -7368,18 +7350,6 @@
       "title": "Full Stack Engineer - 4  (Java, JavaScript, TypeScript, AWS)",
       "location": "McLean, VA",
       "datePosted": "10/30/2026"
-    },
-    {
-      "id": "102634681008",
-      "title": "Senior Director, Enterprise Risk Management",
-      "location": "McLean, VA",
-      "datePosted": "10/30/2026"
-    },
-    {
-      "id": "99752512576",
-      "title": "Senior Director, Product Management, Risk Management",
-      "location": "McLean, VA",
-      "datePosted": "10/12/2026"
     },
     {
       "id": "101913342640",
@@ -8354,18 +8324,6 @@
       "datePosted": "09/21/2026"
     },
     {
-      "id": "101954709184",
-      "title": "Director of Hospitality, Retail Experiences",
-      "location": "McLean, VA",
-      "datePosted": "10/14/2026"
-    },
-    {
-      "id": "101954708976",
-      "title": "Full- stack Engineer 5 - Capital One Shopping Tech (Categories Team) (Remote - Eligible)",
-      "location": "McLean, VA",
-      "datePosted": "10/14/2026"
-    },
-    {
       "id": "101329589408",
       "title": "Staff Full-Stack Engineer",
       "location": "McLean, VA",
@@ -8616,12 +8574,6 @@
       "title": "Full- stack Engineer 4 - Capital One Shopping Tech (Categories Team) (Remote - Eligible)",
       "location": "McLean, VA",
       "datePosted": "10/08/2026"
-    },
-    {
-      "id": "101273103760",
-      "title": "Full-stack Engineer 4 (Manager, IC)",
-      "location": "New York, NY",
-      "datePosted": "09/28/2026"
     },
     {
       "id": "100813797952",

@@ -1,6 +1,18 @@
 {
-  "scrapedAt": "2026-12-30T23:34:12.396Z",
+  "scrapedAt": "2026-12-31T19:33:59.048Z",
   "jobs": [
+    {
+      "id": "101998138080",
+      "title": "Manager, Product Manager, Retail Bank Data",
+      "location": "McLean, VA",
+      "datePosted": "10/15/2026"
+    },
+    {
+      "id": "100950227936",
+      "title": "Full-stack Engineer 4",
+      "location": "Cambridge, MA",
+      "datePosted": "12/31/2026"
+    },
     {
       "id": "101007327584",
       "title": "Full-stack Engineer 4 (Python, Java)",
@@ -194,12 +206,6 @@
       "datePosted": "12/28/2026"
     },
     {
-      "id": "104655702720",
-      "title": "Business Manager - Retail Bank Organizations",
-      "location": "McLean, VA",
-      "datePosted": "12/28/2026"
-    },
-    {
       "id": "104972899872",
       "title": "Senior Manager, Data Scientist - Credit & Sales Intelligence",
       "location": "McLean, VA",
@@ -252,12 +258,6 @@
       "title": "Senior Manager, Product Manager Multi-User Experiences",
       "location": "New York, NY",
       "datePosted": "12/01/2026"
-    },
-    {
-      "id": "101998138080",
-      "title": "Manager, Product Manager, Retail Bank Data",
-      "location": "McLean, VA",
-      "datePosted": "10/15/2026"
     },
     {
       "id": "105014996912",
@@ -426,12 +426,6 @@
       "title": "Full-stack Engineer 4",
       "location": "Plano, TX",
       "datePosted": "09/24/2026"
-    },
-    {
-      "id": "104391394272",
-      "title": "Senior Manager, Product Management- Workplace Experience",
-      "location": "Richmond, VA",
-      "datePosted": "12/09/2026"
     },
     {
       "id": "104934213744",
@@ -654,12 +648,6 @@
       "title": "Staff Full-Stack Engineer (Director, IC) - Managed Services Engineering",
       "location": "McLean, VA",
       "datePosted": "12/18/2026"
-    },
-    {
-      "id": "104892065904",
-      "title": "Sr. Data Analyst - Retail Bank",
-      "location": "McLean, VA",
-      "datePosted": "12/21/2026"
     },
     {
       "id": "103080946224",
@@ -1631,12 +1619,6 @@
       "id": "104687108208",
       "title": "Principal Associate, Data Scientist - Applied AI",
       "location": "McLean, VA",
-      "datePosted": "12/16/2026"
-    },
-    {
-      "id": "104687108096",
-      "title": "Deal Desk Manager, Revenue Operations - Capital One Software (Remote)",
-      "location": "Richmond, VA",
       "datePosted": "12/16/2026"
     },
     {
@@ -3582,12 +3564,6 @@
       "title": "Senior Associate, Art Director — Brand Creative",
       "location": "Richmond, VA",
       "datePosted": "12/04/2026"
-    },
-    {
-      "id": "104306377680",
-      "title": "AI Engineer 5 (AI Foundations)",
-      "location": "New York, NY",
-      "datePosted": "12/07/2026"
     },
     {
       "id": "104306377568",
@@ -6998,18 +6974,6 @@
       "datePosted": "09/25/2026"
     },
     {
-      "id": "102826235168",
-      "title": "AI Engineer 4 (AI Foundations)",
-      "location": "New York, NY",
-      "datePosted": "11/03/2026"
-    },
-    {
-      "id": "102826234928",
-      "title": "Applied Researcher 5 (AI Foundations)",
-      "location": "New York, NY",
-      "datePosted": "11/03/2026"
-    },
-    {
       "id": "102826234752",
       "title": "Full-stack Engineer 5 (Senior Manager, IC) Cloud Operations Resilience Engineering)",
       "location": "McLean, VA",
@@ -8300,12 +8264,6 @@
       "datePosted": "10/14/2026"
     },
     {
-      "id": "101945691632",
-      "title": "Applied Researcher 4 (AI Foundations)",
-      "location": "San Jose, CA",
-      "datePosted": "10/14/2026"
-    },
-    {
       "id": "101923347904",
       "title": "Senior Product Manager, AI Enablement - Analytics: Capital One Shopping (Remote-Eligible)",
       "location": "McLean, VA",
@@ -9248,12 +9206,6 @@
       "datePosted": "09/25/2026"
     },
     {
-      "id": "101148509184",
-      "title": "Full Stack Engineer 4",
-      "location": "New York, NY",
-      "datePosted": "09/25/2026"
-    },
-    {
       "id": "101148509024",
       "title": "Full Stack Engineer 4 (Bank Tech)",
       "location": "Richmond, VA",
@@ -9389,12 +9341,6 @@
       "id": "101058579808",
       "title": "Full Stack Engineer 4 (Bank Tech)",
       "location": "McLean, VA",
-      "datePosted": "09/23/2026"
-    },
-    {
-      "id": "101053670800",
-      "title": "Applied Researcher 5 (AI Foundations - LLM, Optimization and Finetuning)",
-      "location": "New York, NY",
       "datePosted": "09/23/2026"
     },
     {
@@ -9584,12 +9530,6 @@
       "datePosted": "09/21/2026"
     },
     {
-      "id": "100950229232",
-      "title": "Applied Researcher 4 (AI Foundations - LLM, Optimization and Finetuning)",
-      "location": "New York, NY",
-      "datePosted": "09/21/2026"
-    },
-    {
       "id": "100950228592",
       "title": "Staff Full-stack Engineer",
       "location": "Riverwoods, IL",
@@ -9602,21 +9542,9 @@
       "datePosted": "09/21/2026"
     },
     {
-      "id": "100950227744",
-      "title": "AI Engineer 5 ((AI Foundations, LLM Core and Agentic AI)",
-      "location": "New York, NY",
-      "datePosted": "09/21/2026"
-    },
-    {
       "id": "100950227552",
       "title": "Full Stack Engineer 4",
       "location": "Plano, TX",
-      "datePosted": "09/21/2026"
-    },
-    {
-      "id": "100950226896",
-      "title": "AI Engineer 4 (AI Foundations, LLM Core and Agentic AI)",
-      "location": "New York, NY",
       "datePosted": "09/21/2026"
     },
     {
